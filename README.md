@@ -1,6 +1,8 @@
-# Welcome to Kindling (under development)
+# Welcome to Kindling 
 This is a website/community that I built for hackers to find project ideas to build, either for fun or for hackathon. However, this website is still in its developing stage. Go try out the project here: https://kindling-tau.vercel.app/
-Please note: the website is still under development, so many features and security aspects are not finalized.
+To test this website, use the following login:
+Email: testing@gmail.com
+Password: helloworld
 
 ### Why do I want to create this website?
 Personally, I always face the difficulty of coming up with what to build, especially for activities like hack club. I wouldn't consider myself as a super ceative person, so a lot of the times I want to code projects, but I ran out of meaningful ideas.
